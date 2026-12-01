@@ -1,0 +1,36 @@
+# Packages that scripts/optimize.sh will remove for user 0 (the main user).
+# Removal uses "pm uninstall --user 0": the APK stays on the system partition,
+# so scripts/restore.sh (or a factory reset) brings every one of them back.
+#
+# Format: <package>  # <what it is>
+# Lines starting with "#" are ignored. Delete or comment out any line to keep that app.
+# Packages that aren't installed on your tablet are skipped automatically.
+
+# --- Preinstalled third-party apps ---
+com.facebook.katana                       # Facebook
+com.facebook.appmanager                   # Facebook App Manager
+com.facebook.services                     # Facebook Services
+com.facebook.system                       # Facebook App Installer
+com.netflix.mediaclient                   # Netflix (reinstall from Play Store if wanted)
+com.netflix.partner.activation            # Netflix activation stub
+com.microsoft.skydrive                    # OneDrive (reinstall from Play Store if wanted)
+com.linkedin.android                      # LinkedIn
+
+# --- Samsung extras ---
+com.samsung.android.app.tips              # Samsung Tips
+com.samsung.android.app.spage             # Samsung Free / Bixby Home feed
+com.samsung.android.rubin.app             # Customization Service (ad/usage profiling)
+com.samsung.android.stickercenter         # Sticker Center
+com.samsung.android.app.watchmanagerstub  # Galaxy Wearable stub
+com.samsung.android.service.peoplestripe  # Edge panel: People
+com.samsung.android.ardrawing             # AR Doodle
+com.samsung.android.aremoji               # AR Emoji
+com.samsung.android.arzone                # AR Zone
+com.samsung.android.bixby.agent           # Bixby Voice
+com.samsung.android.bixby.wakeup          # Bixby wake-up
+com.samsung.android.bixbyvision.framework # Bixby Vision
+com.samsung.android.visionintelligence    # Bixby Vision helpers
+
+# --- Google extras ---
+com.google.android.videos                 # Google TV
+com.google.android.apps.tachyon           # Google Meet
